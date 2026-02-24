@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment-4</title>
+      <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body class="bg-[#edf0f4]">
+<header class="w-[80%] mx-auto my-10">
+        <h1 class="text-2xl font-bold text-black">Job Apllication Tracker</h1>
+   
+<div class="grid grid-cols-3 gap-8 my-10">
+    <div class="bg-slate-300 p-4 rounded-xl">
+        <p>Total</p>
+        <p id="total" class="font-bold">0</p>
+    </div>
+    <div class="bg-slate-300 p-4 rounded-xl">
+        <p>Interview</p>
+        <p class="text-green-500 font-bold">0</p>
+    </div>
+    <div class="bg-slate-300 p-4 rounded-xl">
+        <p>Rejected</p>
+        <p class="font-bold text-red-500">0</p>
+    </div>
+</div>
+</header>
+<hr>
+
+<main class="w-[80%] mx-auto">
+    <div class="flex justify-between">
+        <h2 class="text-xl font-bold text-black my-3">Available Jobs</h2>
+        <p class="font-light my-3">8 jobs</p>
+    </div>
+    <div class="mb-6">
+       <button onclick="toggleStyle('all-btn')" class="bg-blue-500  rounded-lg text-white px-5 py-1" id="all-btn">All</button>
+       <button onclick="toggleStyle('interview-btn')" class="bg-slate-300 rounded-lg  px-4 py-1" id="interview-btn">Interview</button>
+       <button onclick="toggleStyle('rejected-btn')"class="bg-slate-300 rounded-lg  px-4 py-1" id="rejected-btn">Rejected</button>
+    </div>
+<section id="all-card" class="space-y-6">
+
+
+
+    <div class="card flex justify-between  p-8 bg-[#ffffff] rounded-2xl">
+
+        <!-- Left Content -->
+        <div class="space-y-4">
+
+            <div>
+                <p class="work text-xl font-bold">Mobile First Corp</p>
+                <p class="react font-light text-sm">React Native Developer</p>
+                <p class="remote font-light text-xs mt-3">Remote • Full-time • $130,000-$175,000</p>
+            </div>
+
+            <p class="not-applied inline-block bg-gray-300 rounded-lg px-4 py-2">
+                NOT APPLIED
+            </p>
+
+            <p class="para font-normal text-xs">
+                Build cross-platform mobile applications using React Native. Work on products used by millions of users worldwide.
+            </p>
+
+            <!-- Buttons -->
+            <div class="flex gap-3 flex-wrap">
+                <button class="border border-green-500 text-green-600 px-3 py-2 text-sm rounded font-semibold">APPROVED</button>
+                <button class="border border-red-500 text-red-600 px-3 py-2 text-sm rounded font-semibold">REJECTED</button>
+            </div>
+        </div>
+
+        <!-- Right Side Delete Button -->
+        <div>
+            <button class="bg-red-200 rounded-lg text-red-600 px-4 py-2">Delete</button>
+        </div>
+    </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+     <div class="card flex justify-between  p-8 bg-[#ffffff] rounded-2xl">
+
+        <!-- Left Content -->
+        <div class="space-y-4">
+
+            <div>
+                <p class="work text-xl font-bold">WebFlow Agency</p>
+                <p class="react font-light text-sm">Web Designer & Developer</p>
+                <p class="remote font-light text-xs mt-3">Los Angeles, CA
+ • 
+Part-time 
+•
+ $80,000 - $120,000</p>
+            </div>
+
+            <p class="not-applied inline-block bg-gray-300 rounded-lg px-4 py-2">
+                NOT APPLIED
+            </p>
+
+            <p class="para font-normal text-xs">Create stunning web experiences for high-profile clients. Must have portfolio and experience with modern web design trends.</p>
+
+            <!-- Buttons -->
+            <div class="flex gap-3 flex-wrap">
+                <button class="border border-green-500 text-green-600 px-3 py-2 text-sm rounded font-semibold">APPROVED</button>
+                <button class="border border-red-500 text-red-600 px-3 py-2 text-sm rounded font-semibold">REJECTED</button>
+            </div>
+        </div>
+
+        <!-- Right Side Delete Button -->
+        <div>
+            <button class="bg-red-200 rounded-lg text-red-600 px-4 py-2">Delete</button>
+        </div>
+    </div>
+
+    <div class="card flex justify-between  p-8 bg-[#ffffff] rounded-2xl">
+
+        <!-- Left Content -->
+        <div class="space-y-4">
+
+            <div>
+                <p class="work text-xl font-bold">DataViz Solutions</p>
+                <p class="react font-light text-sm">Data Visualization Specialist</p>
+                <p class="remote font-light text-xs mt-3">Boston, MA 
+•
+ Full-time
+ •
+ $125,000 - $165,000</p>
+            </div>
+
+            <p class="not-applied inline-block bg-gray-300 rounded-lg px-4 py-2">
+                NOT APPLIED
+            </p>
+
+            <p class="para font-normal text-xs">
+               Transform complex data into compelling visualizations. Required skills: D3.js, React, and strong analytical thinking.
+            </p>
+
+            <!-- Buttons -->
+            <div class="flex gap-3 flex-wrap">
+                <button class="border border-green-500 text-green-600 px-3 py-2 text-sm rounded font-semibold">APPROVED</button>
+                <button class="border border-red-500 text-red-600 px-3 py-2 text-sm rounded font-semibold">REJECTED</button>
+            </div>
+        </div>
+
+        <!-- Right Side Delete Button -->
+        <div>
+            <button class="bg-red-200 rounded-lg text-red-600 px-4 py-2">Delete </button>
+        </div>
+    </div>
+
+     <div class="card flex justify-between  p-8 bg-[#ffffff] rounded-2xl">
+
+        <!-- Left Content -->
+        <div class="space-y-4">
+
+            <div>
+                <p class="work text-xl font-bold">CloudFirst Inc</p>
+                <p class="react font-light text-sm">Backend Developer</p>
+                <p class="remote font-light text-xs mt-3">Seattle, WA
+ •
+ Full-time
+ •
+ $140,000 - $190,000</p>
+            </div>
+
+            <p class="not-applied inline-block bg-gray-300 rounded-lg px-4 py-2">
+                NOT APPLIED
+            </p>
+
+            <p class="para font-normal text-xs">
+               Design and maintain scalable backend systems using Python and AWS. Work with modern DevOps practices and cloud infrastructure.
+            </p>
+
+            <!-- Buttons -->
+            <div class="flex gap-3 flex-wrap">
+                <button class="border border-green-500 text-green-600 px-3 py-2 text-sm rounded font-semibold">APPROVED</button>
+                <button class="border border-red-500 text-red-600 px-3 py-2 text-sm rounded font-semibold">REJECTED</button>
+            </div>
+        </div>
+
+        <!-- Right Side Delete Button -->
+        <div>
+            <button class="bg-red-200 rounded-lg text-red-600 px-4 py-2">Delete</button>
+        </div>
+    </div>
+
+      <div class="card flex justify-between p-8 bg-[#ffffff] rounded-2xl">
+
+        <!-- Left Content -->
+        <div class="space-y-4">
+
+            <div>
+                <p class="work text-xl font-bold">Innovation Labs</p>
+                <p class="react font-light text-sm">UI/UX Engineer</p>
+                <p class="remote font-light text-xs mt-3">Austin, TX
+ •
+ Full-time
+ •
+ $110,000 - $150,000</p>
+            </div>
+
+            <p class="not-applied inline-block bg-gray-300 rounded-lg px-4 py-2">
+                NOT APPLIED
+            </p>
+
+            <p class="para font-normal text-xs">
+               Create beautiful and functional user interfaces for our suite of products. Strong design skills and frontend development expertise required.
+            </p>
+
+            <!-- Buttons -->
+            <div class="flex gap-3 flex-wrap">
+                <button class="border border-green-500 text-green-600 px-3 py-2 text-sm rounded font-semibold">APPROVED</button>
+                <button class="border border-red-500 text-red-600 px-3 py-2 text-sm rounded font-semibold">REJECTED</button>
+            </div>
+        </div>
+
+        <!-- Right Side Delete Button -->
+        <div>
+            <button class="bg-red-200 rounded-lg text-red-600 px-4 py-2">Delete</button>
+        </div>
+    </div>
+
+     <div class="card flex justify-between p-8 bg-[#ffffff] rounded-2xl">
+
+        <!-- Left Content -->
+        <div class="space-y-4">
+
+            <div>
+                <p class="work text-xl font-bold">MegaCorp Solutions</p>
+                <p class="react font-light text-sm">JavaScript Developer</p>
+                <p class="remote font-light text-xs mt-3">New York, NY
+ • 
+Full-time 
+•
+ $130,000 - $170,00</p>
+            </div>
+
+            <p class="not-applied inline-block bg-gray-300 rounded-lg px-4 py-2">
+                NOT APPLIED
+            </p>
+
+            <p class="para font-normal text-xs">
+                Build enterprise applications with JavaScript and modern frameworks. We offer competitive compensation, health insurance, and professional development opportunities.
+            </p>
+
+            <!-- Buttons -->
+            <div class="flex gap-3 flex-wrap">
+                <button class="border border-green-500 text-green-600 px-3 py-2 text-sm rounded font-semibold">APPROVED</button>
+                <button class="border border-red-500 text-red-600 px-3 py-2 text-sm rounded font-semibold">REJECTED</button>
+            </div>
+        </div>
+
+        <!-- Right Side Delete Button -->
+        <div>
+            <button class="bg-red-200 rounded-lg text-red-600 px-4 py-2">Delete</button>
+        </div>
+    </div>
+
+    <div class="card flex justify-between p-8 bg-[#ffffff] rounded-2xl">
+
+        <!-- Left Content -->
+        <div class="space-y-4">
+
+            <div>
+                <p class="work text-xl font-bold">StartupXYZ</p>
+                <p class="react font-light text-sm">Full Stack Engineer</p>
+                <p class="remote font-light text-xs mt-3">Remote
+ • 
+Full-time 
+•
+ $120,000 - $160,000</p>
+            </div>
+
+            <p class="not-applied inline-block bg-gray-300 rounded-lg px-4 py-2">
+                NOT APPLIED
+            </p>
+
+            <p class="para font-normal text-xs">
+                Join our fast-growing startup and work on our core platform. Experience with Node.js and React required. Great benefits and equity package included.
+            </p>
+
+            <!-- Buttons -->
+            <div class="flex gap-3 flex-wrap">
+                <button class="border border-green-500 text-green-600 px-3 py-2 text-sm rounded font-semibold">APPROVED</button>
+                <button class="border border-red-500 text-red-600 px-3 py-2 text-sm rounded font-semibold">REJECTED</button>
+            </div>
+        </div>
+
+        <!-- Right Side Delete Button -->
+        <div>
+            <button class="bg-red-200 rounded-lg text-red-600 px-4 py-2">Delete</button>
+        </div>
+    </div>
+
+     <div class="card flex justify-between p-8 bg-[#ffffff] rounded-2xl">
+
+        <!-- Left Content -->
+        <div class="space-y-4">
+
+            <div>
+                <p class="work text-xl font-bold">TechCorp Industries</p>
+                <p class="react font-light text-sm">Senior Frontend Developer</p>
+                <p class="remote font-light text-xs mt-3">San Francisco, CA
+ • 
+Full-time 
+•
+ $130,000 - $175,000</p>
+            </div>
+
+            <p class="not-applied inline-block bg-gray-300 rounded-lg px-4 py-2">
+                NOT APPLIED
+            </p>
+
+            <p class="para font-normal text-xs">
+               We are looking for an experienced Frontend Developer to build scalable web applications using React and TypeScript. You will work with a talented team on cutting-edge projects.
+            </p>
+
+            <!-- Buttons -->
+            <div class="flex gap-3 flex-wrap">
+                <button class="border border-green-500 text-green-600 px-3 py-2 text-sm rounded font-semibold">APPROVED</button>
+                <button class="border border-red-500 text-red-600 px-3 py-2 text-sm rounded font-semibold">REJECTED</button>
+            </div>
+        </div>
+
+        <!-- Right Side Delete Button -->
+        <div>
+            <button class="bg-red-200 rounded-lg text-red-600 px-4 py-2">Delete</button>
+        </div>
+    </div>
+</section>
+
+</main>
+
+
+
+
+
+<script src="script.js"></script>
+</body>
+</html>
