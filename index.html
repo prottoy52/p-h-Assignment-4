@@ -15,27 +15,29 @@
         <p>Total</p>
         <p id="total" class="font-bold">0</p>
     </div>
+
     <div class="bg-slate-300 p-4 rounded-xl">
-        <p>Interview</p>
-        <p class="text-green-500 font-bold">0</p>
-    </div>
-    <div class="bg-slate-300 p-4 rounded-xl">
-        <p>Rejected</p>
-        <p class="font-bold text-red-500">0</p>
-    </div>
+    <p>Interview</p>
+    <p id="interview-count" class="text-green-500 font-bold">0</p>
+</div>
+
+<div class="bg-slate-300 p-4 rounded-xl">
+    <p>Rejected</p>
+    <p id="rejected-count" class="font-bold text-red-500">0</p>
+</div>
 </div>
 </header>
 <hr>
 
-<main class="w-[80%] mx-auto">
+<main class="w-[80%] mx-auto pb-10">
     <div class="flex justify-between">
         <h2 class="text-xl font-bold text-black my-3">Available Jobs</h2>
         <p class="font-light my-3">8 jobs</p>
     </div>
     <div class="mb-6">
        <button onclick="toggleStyle('all-btn')" class="bg-blue-500  rounded-lg text-white px-5 py-1" id="all-btn">All</button>
-       <button onclick="toggleStyle('interview-btn')" class="bg-slate-300 rounded-lg  px-4 py-1" id="interview-btn">Interview</button>
-       <button onclick="toggleStyle('rejected-btn')"class="bg-slate-300 rounded-lg  px-4 py-1" id="rejected-btn">Rejected</button>
+       <button onclick="toggleStyle('interview-btn')" class=" bg-slate-300 rounded-lg  px-4 py-1" id="interview-btn">Interview</button>
+       <button onclick="toggleStyle('rejected-btn')"class=" bg-slate-300 rounded-lg  px-4 py-1" id="rejected-btn">Rejected</button>
     </div>
 <section id="all-card" class="space-y-6">
 
@@ -52,7 +54,7 @@
                 <p class="remote font-light text-xs mt-3">Remote • Full-time • $130,000-$175,000</p>
             </div>
 
-            <p class="not-applied inline-block bg-gray-300 rounded-lg px-4 py-2">
+            <p id="status1" class="not-applied inline-block bg-gray-300 rounded-lg px-4 py-2">
                 NOT APPLIED
             </p>
 
@@ -349,10 +351,6 @@ Full-time
 </section>
 
 </main>
-
-
-
-
 
 <script src="script.js"></script>
 </body>
